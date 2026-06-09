@@ -1,0 +1,33 @@
+# 数据集压缩包（不上传）
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Conda 环境目录（不上传）
+envs/
+.venv/
+venv/
+ENV/
+
+# 可能已解压的数据集文件夹
+datasets/
+gtFine/
+leftImg8bit/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 模型文件和大文件（根据实际情况可增减）
+*.pth
+*.caffemodel
+*.h5
+*.pb
+*.bin
+
+# IDE 和系统文件
+.vscode/
+.idea/
+.DS_Store
